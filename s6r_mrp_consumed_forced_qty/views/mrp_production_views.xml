@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="mrp_production_form_view" model="ir.ui.view">
+        <field name="name">mrp.production.form.consumed.forced.qty</field>
+        <field name="model">mrp.production</field>
+        <field name="inherit_id" ref="mrp.mrp_production_form_view" />
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='move_raw_ids']/list/field[@name='product_uom_qty'][last()]" position="after">
+                <field
+                    name="qty_consumed_forced"
+                    optional="show"
+                    sum="Forced Consumed Qty"
+                    readonly="parent.state in ('done', 'cancel') or state in ('done', 'cancel')"
+                />
+            </xpath>
+        </field>
+    </record>
+</odoo>

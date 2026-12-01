@@ -1,0 +1,129 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* s6r_mrp_consumed_forced_qty
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 15:54+0000\n"
+"PO-Revision-Date: 2026-12-01 15:54+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: s6r_mrp_consumed_forced_qty
+#: model:ir.module.module,description:base.module_s6r_mrp_consumed_forced_qty
+msgid ""
+"\n"
+"This module allows to force, on the components of a manufacturing order, a quantity already consumed\n"
+"outside Odoo (legacy system, other manufacturing order...). The forced quantity is deducted from the\n"
+"quantity to consume and from the components picking, without stock move, valuation or analytic cost.\n"
+"It is useful in customer data import scenarios where the work in progress of the legacy system is\n"
+"taken over.\n"
+msgstr ""
+"\n"
+"Ce module permet de forcer, sur les composants d'un ordre de fabrication, une quantité déjà consommée\n"
+"hors d'Odoo (ancien système, autre ordre de fabrication...). La quantité forcée est déduite de la\n"
+"quantité à consommer et du prélèvement des composants, sans mouvement de stock, valorisation ni coût analytique.\n"
+"Il est utile lors des reprises de données client, pour reprendre les encours de fabrication de l'ancien\n"
+"système.\n"
+
+#. module: s6r_mrp_consumed_forced_qty
+#. odoo-python
+#: code:addons/s6r_mrp_consumed_forced_qty/models/stock_move.py:0
+msgid "A forced consumed quantity cannot be set on the kit %(product)s."
+msgstr "Une quantité consommée forcée ne peut pas être saisie sur le kit %(product)s."
+
+#. module: s6r_mrp_consumed_forced_qty
+#: model:ir.model.fields,field_description:s6r_mrp_consumed_forced_qty.field_mrp_consumption_warning__display_name
+#: model:ir.model.fields,field_description:s6r_mrp_consumed_forced_qty.field_mrp_production__display_name
+#: model:ir.model.fields,field_description:s6r_mrp_consumed_forced_qty.field_stock_move__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: s6r_mrp_consumed_forced_qty
+#: model:ir.module.module,summary:base.module_s6r_mrp_consumed_forced_qty
+msgid ""
+"Force the quantity of components already consumed outside Odoo on "
+"manufacturing orders"
+msgstr ""
+"Forcer la quantité de composants déjà consommée hors d'Odoo sur les ordres "
+"de fabrication"
+
+#. module: s6r_mrp_consumed_forced_qty
+#: model:ir.model.fields,field_description:s6r_mrp_consumed_forced_qty.field_stock_move__qty_consumed_forced
+#: model_terms:ir.ui.view,arch_db:s6r_mrp_consumed_forced_qty.mrp_production_form_view
+msgid "Forced Consumed Qty"
+msgstr "Qté consommée forcée"
+
+#. module: s6r_mrp_consumed_forced_qty
+#: model:ir.model.fields,field_description:s6r_mrp_consumed_forced_qty.field_mrp_consumption_warning__id
+#: model:ir.model.fields,field_description:s6r_mrp_consumed_forced_qty.field_mrp_production__id
+#: model:ir.model.fields,field_description:s6r_mrp_consumed_forced_qty.field_stock_move__id
+msgid "ID"
+msgstr ""
+
+#. module: s6r_mrp_consumed_forced_qty
+#: model:ir.model,name:s6r_mrp_consumed_forced_qty.model_mrp_production
+msgid "Manufacturing Order"
+msgstr "Ordre de fabrication"
+
+#. module: s6r_mrp_consumed_forced_qty
+#: model:ir.model.fields,help:s6r_mrp_consumed_forced_qty.field_stock_move__qty_consumed_forced
+msgid ""
+"Quantity already consumed outside Odoo (legacy system, other manufacturing "
+"order...). It is deducted from the quantity to consume, without stock move, "
+"valuation or analytic cost."
+msgstr ""
+"Quantité déjà consommée hors d'Odoo (ancien système, autre ordre de "
+"fabrication...). Elle est déduite de la quantité à consommer, sans mouvement "
+"de stock, valorisation ni coût analytique."
+
+#. module: s6r_mrp_consumed_forced_qty
+#: model:ir.module.module,shortdesc:base.module_s6r_mrp_consumed_forced_qty
+msgid "S6R Manufacturing Order Consumed Forced Qty"
+msgstr "S6R Ordre de fabrication - Quantité consommée forcée"
+
+#. module: s6r_mrp_consumed_forced_qty
+#: model:ir.model,name:s6r_mrp_consumed_forced_qty.model_stock_move
+msgid "Stock Move"
+msgstr "Mouvement de stock"
+
+#. module: s6r_mrp_consumed_forced_qty
+#. odoo-python
+#: code:addons/s6r_mrp_consumed_forced_qty/models/stock_move.py:0
+msgid ""
+"The forced consumed quantity of %(product)s cannot be changed on a done or "
+"cancelled move."
+msgstr ""
+"La quantité consommée forcée de %(product)s ne peut pas être modifiée sur un "
+"mouvement terminé ou annulé."
+
+#. module: s6r_mrp_consumed_forced_qty
+#. odoo-python
+#: code:addons/s6r_mrp_consumed_forced_qty/models/stock_move.py:0
+msgid "The forced consumed quantity of %(product)s cannot be negative."
+msgstr "La quantité consommée forcée de %(product)s ne peut pas être négative."
+
+#. module: s6r_mrp_consumed_forced_qty
+#. odoo-python
+#: code:addons/s6r_mrp_consumed_forced_qty/models/stock_move.py:0
+msgid ""
+"The forced consumed quantity of %(product)s exceeds the remaining quantity "
+"to consume."
+msgstr ""
+"La quantité consommée forcée de %(product)s dépasse la quantité restant à "
+"consommer."
+
+#. module: s6r_mrp_consumed_forced_qty
+#: model:ir.model,name:s6r_mrp_consumed_forced_qty.model_mrp_consumption_warning
+msgid ""
+"Wizard for warning about mismatching expected vs actual component "
+"consumption quantities for MOs"
+msgstr ""
+"Assistant d'avertissement des écarts entre les quantités de composants "
+"consommées attendues et réelles pour les ordres de fabrication"
