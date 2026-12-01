@@ -68,9 +68,49 @@ msgid "ID"
 msgstr ""
 
 #. module: s6r_mrp_consumed_forced_qty
+#: model:res.groups,name:s6r_mrp_consumed_forced_qty.group_mrp_consumed_forced_qty
+msgid "Manage forced consumed quantities"
+msgstr "Gérer les quantités consommées forcées"
+
+#. module: s6r_mrp_consumed_forced_qty
+#: model:res.groups,comment:s6r_mrp_consumed_forced_qty.group_mrp_consumed_forced_qty
+msgid ""
+"Show the Original Qty, Forced Consumed Qty and Total Consumed Qty columns on "
+"the components of manufacturing orders."
+msgstr ""
+"Affiche les colonnes Qté d'origine, Qté consommée forcée et Consommé total "
+"sur les composants des ordres de fabrication."
+
+#. module: s6r_mrp_consumed_forced_qty
+#: model:ir.model.fields,help:s6r_mrp_consumed_forced_qty.field_stock_move__qty_consumed_total
+msgid "Quantity consumed in Odoo plus forced consumed quantity."
+msgstr "Quantité consommée dans Odoo plus quantité consommée forcée."
+
+#. module: s6r_mrp_consumed_forced_qty
+#: model:ir.model.fields,field_description:s6r_mrp_consumed_forced_qty.field_stock_move__qty_consumed_total
+#: model_terms:ir.ui.view,arch_db:s6r_mrp_consumed_forced_qty.mrp_production_form_view
+msgid "Total Consumed Qty"
+msgstr "Consommé total"
+
+#. module: s6r_mrp_consumed_forced_qty
 #: model:ir.model,name:s6r_mrp_consumed_forced_qty.model_mrp_production
 msgid "Manufacturing Order"
 msgstr "Ordre de fabrication"
+
+#. module: s6r_mrp_consumed_forced_qty
+#: model:ir.model.fields,help:s6r_mrp_consumed_forced_qty.field_stock_move__qty_original
+msgid ""
+"Full quantity of the component: forced consumed quantity plus quantity to "
+"consume."
+msgstr ""
+"Quantité totale du composant : quantité consommée forcée plus quantité à "
+"consommer."
+
+#. module: s6r_mrp_consumed_forced_qty
+#: model:ir.model.fields,field_description:s6r_mrp_consumed_forced_qty.field_stock_move__qty_original
+#: model_terms:ir.ui.view,arch_db:s6r_mrp_consumed_forced_qty.mrp_production_form_view
+msgid "Original Qty"
+msgstr "Qté d'origine"
 
 #. module: s6r_mrp_consumed_forced_qty
 #: model:ir.model.fields,help:s6r_mrp_consumed_forced_qty.field_stock_move__qty_consumed_forced

@@ -26,6 +26,7 @@ taken over.
         "static/description/icon.png",
     ],
     "data": [
+        "security/security.xml",
         "views/mrp_production_views.xml",
     ],
     "auto_install": False,

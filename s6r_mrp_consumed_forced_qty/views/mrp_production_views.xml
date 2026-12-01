@@ -5,12 +5,28 @@
         <field name="model">mrp.production</field>
         <field name="inherit_id" ref="mrp.mrp_production_form_view" />
         <field name="arch" type="xml">
-            <xpath expr="//field[@name='move_raw_ids']/list/field[@name='product_uom_qty'][last()]" position="after">
+            <xpath expr="//field[@name='move_raw_ids']/list/field[@name='product_uom_qty'][1]" position="before">
+                <field
+                    name="qty_original"
+                    optional="show"
+                    sum="Original Qty"
+                    groups="s6r_mrp_consumed_forced_qty.group_mrp_consumed_forced_qty"
+                />
                 <field
                     name="qty_consumed_forced"
                     optional="show"
+                    groups="s6r_mrp_consumed_forced_qty.group_mrp_consumed_forced_qty"
                     sum="Forced Consumed Qty"
                     readonly="parent.state in ('done', 'cancel') or state in ('done', 'cancel')"
+                />
+            </xpath>
+            <xpath expr="//field[@name='move_raw_ids']/list/field[@name='quantity']" position="after">
+                <field
+                    name="qty_consumed_total"
+                    optional="show"
+                    sum="Total Consumed Qty"
+                    column_invisible="parent.state == 'draft'"
+                    groups="s6r_mrp_consumed_forced_qty.group_mrp_consumed_forced_qty"
                 />
             </xpath>
         </field>

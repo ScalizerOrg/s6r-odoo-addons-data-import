@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <data noupdate="1">
+        <record id="group_mrp_consumed_forced_qty" model="res.groups">
+            <field name="name">Manage forced consumed quantities</field>
+            <field
+                name="comment"
+            >Show the Original Qty, Forced Consumed Qty and Total Consumed Qty columns on the components of manufacturing orders.</field>
+            <field name="user_ids" eval="[(4, ref('base.user_root')), (4, ref('base.user_admin'))]" />
+        </record>
+    </data>
+</odoo>
