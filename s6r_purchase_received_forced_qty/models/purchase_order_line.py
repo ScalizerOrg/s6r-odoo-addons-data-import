@@ -7,7 +7,7 @@ class PurchaseOrderLine(models.Model):
     qty_received_forced = fields.Float(
         string="Forced Received Qty",
         help= "Qty already received but not related to existing stock move in Odoo (for history data import purposes)",
-        digits='Product Unit of Measure',
+        digits='Product Unit',
         copy=False,
     )
 

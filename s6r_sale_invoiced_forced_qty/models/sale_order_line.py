@@ -7,7 +7,7 @@ class SaleOrderLine(models.Model):
     qty_invoiced_forced = fields.Float(
         string="Forced Invoiced Quantity",
         help= "Qty already invoiced but not related to existing invoices in Odoo (for history data import purposes)",
-        digits='Product Unit of Measure',
+        digits='Product Unit',
         copy=False,
     )
 
