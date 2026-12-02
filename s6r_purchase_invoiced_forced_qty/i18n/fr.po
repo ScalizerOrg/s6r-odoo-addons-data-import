@@ -4,10 +4,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 17.0+e\n"
+"Project-Id-Version: Odoo Server 20.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-12-10 08:57+0000\n"
-"PO-Revision-Date: 2024-12-10 08:57+0000\n"
+"POT-Creation-Date: 2026-12-02 07:39+0000\n"
+"PO-Revision-Date: 2026-12-02 07:39+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -16,14 +16,40 @@ msgstr ""
 "Plural-Forms: \n"
 
 #. module: s6r_purchase_invoiced_forced_qty
+#: model:ir.module.module,description:base.module_s6r_purchase_invoiced_forced_qty
+msgid ""
+"\n"
+"This module allows to force the invoiced quantity on Purchase Orders,\n"
+"it is useful in customer data import scenarios where the historical supplier invoices are not imported.\n"
+msgstr ""
+"\n"
+"Ce module permet de forcer la quantité facturée sur les commandes d'achat,\n"
+"il est utile lors des reprises de données client où les factures fournisseur historiques ne sont pas importées.\n"
+
+#. module: s6r_purchase_invoiced_forced_qty
 #: model_terms:ir.ui.view,arch_db:s6r_purchase_invoiced_forced_qty.purchase_order_form_inherit_s6r
 msgid "Billed Forced"
 msgstr "Qté facturée (forcée)"
 
 #. module: s6r_purchase_invoiced_forced_qty
+#: model:ir.model.fields,field_description:s6r_purchase_invoiced_forced_qty.field_purchase_order_line__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: s6r_purchase_invoiced_forced_qty
 #: model:ir.model.fields,field_description:s6r_purchase_invoiced_forced_qty.field_purchase_order_line__qty_invoiced_forced
 msgid "Forced Billed Qty"
 msgstr "Quantité facturée (forcée)"
+
+#. module: s6r_purchase_invoiced_forced_qty
+#: model:ir.model.fields,field_description:s6r_purchase_invoiced_forced_qty.field_purchase_order_line__id
+msgid "ID"
+msgstr ""
+
+#. module: s6r_purchase_invoiced_forced_qty
+#: model:res.groups,name:s6r_purchase_invoiced_forced_qty.group_purchase_invoiced_forced_qty
+msgid "Manage forced billed quantities on purchase orders"
+msgstr "Gérer les quantités facturées forcées des achats"
 
 #. module: s6r_purchase_invoiced_forced_qty
 #: model:ir.model,name:s6r_purchase_invoiced_forced_qty.model_purchase_order_line
@@ -35,4 +61,23 @@ msgstr "Ligne de bon de commande"
 msgid ""
 "Qty already invoiced but not related to existing supplier invoices in Odoo "
 "(for history data import purposes)"
-msgstr "Quantité déjà facturée mais non liée à des factures fournisseur existantes dans Odoo (pour les import de données client historique)."
+msgstr ""
+"Quantité déjà facturée mais non liée à des factures fournisseur existantes "
+"dans Odoo (pour les import de données client historique)."
+
+#. module: s6r_purchase_invoiced_forced_qty
+#: model:ir.module.module,shortdesc:base.module_s6r_purchase_invoiced_forced_qty
+msgid "S6R Purchase Order Invoiced Forced Qty"
+msgstr "S6R Commande d'achat - Quantité facturée forcée"
+
+#. module: s6r_purchase_invoiced_forced_qty
+#: model:res.groups,comment:s6r_purchase_invoiced_forced_qty.group_purchase_invoiced_forced_qty
+msgid "Show the forced billed quantity on purchase order lines."
+msgstr ""
+"Affiche la quantité facturée forcée sur les lignes de commande d'achat."
+
+#. module: s6r_purchase_invoiced_forced_qty
+#: model:ir.module.module,summary:base.module_s6r_purchase_invoiced_forced_qty
+msgid "This module allows to force the invoiced quantity on Purchase Orders"
+msgstr ""
+"Ce module permet de forcer la quantité facturée sur les commandes d'achat"

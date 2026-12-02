@@ -1,0 +1,84 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* s6r_purchase_received_forced_qty
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 07:39+0000\n"
+"PO-Revision-Date: 2026-12-02 07:39+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: s6r_purchase_received_forced_qty
+#: model:ir.module.module,description:base.module_s6r_purchase_received_forced_qty
+msgid ""
+"\n"
+"This module allows to force the received quantity on Purchase Order Lines,\n"
+"it is useful in customer data import scenarios where the historical stock moves are not imported.\n"
+msgstr ""
+"\n"
+"Ce module permet de forcer la quantité reçue sur les lignes de commande d'achat,\n"
+"il est utile lors des reprises de données client où les mouvements de stock historiques ne sont pas importés.\n"
+
+#. module: s6r_purchase_received_forced_qty
+#: model:ir.model.fields,field_description:s6r_purchase_received_forced_qty.field_purchase_order_line__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: s6r_purchase_received_forced_qty
+#: model:ir.model.fields,field_description:s6r_purchase_received_forced_qty.field_purchase_order_line__qty_received_forced
+msgid "Forced Received Qty"
+msgstr "Quantité reçue (forcée)"
+
+#. module: s6r_purchase_received_forced_qty
+#: model:ir.model.fields,field_description:s6r_purchase_received_forced_qty.field_purchase_order_line__id
+msgid "ID"
+msgstr ""
+
+#. module: s6r_purchase_received_forced_qty
+#: model:res.groups,name:s6r_purchase_received_forced_qty.group_purchase_received_forced_qty
+msgid "Manage forced received quantities on purchase orders"
+msgstr "Gérer les quantités reçues forcées des achats"
+
+#. module: s6r_purchase_received_forced_qty
+#: model:ir.model,name:s6r_purchase_received_forced_qty.model_purchase_order_line
+msgid "Purchase Order Line"
+msgstr "Ligne de bon de commande"
+
+#. module: s6r_purchase_received_forced_qty
+#: model:ir.model.fields,help:s6r_purchase_received_forced_qty.field_purchase_order_line__qty_received_forced
+msgid ""
+"Qty already received but not related to existing stock move in Odoo (for "
+"history data import purposes)"
+msgstr ""
+"Quantité déjà reçue mais non liée à des mouvements de stock existants dans "
+"Odoo (pour les imports de données client historiques)."
+
+#. module: s6r_purchase_received_forced_qty
+#: model_terms:ir.ui.view,arch_db:s6r_purchase_received_forced_qty.purchase_order_form_inherit_s6r
+msgid "Received Forced"
+msgstr "Qté reçue (forcée)"
+
+#. module: s6r_purchase_received_forced_qty
+#: model:ir.module.module,shortdesc:base.module_s6r_purchase_received_forced_qty
+msgid "S6R Purchase Order Line Received Forced Qty"
+msgstr "S6R Ligne de commande d'achat - Quantité reçue forcée"
+
+#. module: s6r_purchase_received_forced_qty
+#: model:res.groups,comment:s6r_purchase_received_forced_qty.group_purchase_received_forced_qty
+msgid "Show the forced received quantity on purchase order lines."
+msgstr "Affiche la quantité reçue forcée sur les lignes de commande d'achat."
+
+#. module: s6r_purchase_received_forced_qty
+#: model:ir.module.module,summary:base.module_s6r_purchase_received_forced_qty
+msgid ""
+"This module allows to force the received quantity on Purchase Order Lines"
+msgstr ""
+"Ce module permet de forcer la quantité reçue sur les lignes de commande "
+"d'achat"

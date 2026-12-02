@@ -2,7 +2,7 @@
 # License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl.html).
 {
     'name': 'S6R Purchase Order Invoiced Forced Qty',
-    'version': '20.0.1.0.0',
+    'version': '20.0.1.1.0',
     'author': 'Scalizer',
     'website': 'https://www.scalizer.fr',
     'summary': "This module allows to force the invoiced quantity on Purchase Orders",
@@ -24,6 +24,7 @@ it is useful in customer data import scenarios where the historical supplier inv
     'images': [
     ],
     'data': [
+        'security/security.xml',
         'views/purchase_order_views.xml',
     ],
     'auto_install': False,

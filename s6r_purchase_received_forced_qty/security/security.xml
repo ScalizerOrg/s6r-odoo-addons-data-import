@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <data noupdate="1">
+        <record id="group_purchase_received_forced_qty" model="res.groups">
+            <field name="name">Manage forced received quantities on purchase orders</field>
+            <field name="comment">Show the forced received quantity on purchase order lines.</field>
+            <field name="user_ids" eval="[(4, ref('base.user_root')), (4, ref('base.user_admin'))]" />
+        </record>
+    </data>
+</odoo>
