@@ -9,7 +9,7 @@
                     <field name="qty_received_forced"
                            string="Received Forced"
                            optional="hide"
-                           groups="base.group_system"/>
+                           groups="s6r_purchase_received_forced_qty.group_purchase_received_forced_qty"/>
                 </xpath>
             </field>
         </record>

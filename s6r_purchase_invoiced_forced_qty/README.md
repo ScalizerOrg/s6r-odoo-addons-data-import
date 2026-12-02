@@ -7,6 +7,9 @@ it is useful in customer data import scenarios where the historical supplier inv
 
 ## Usage
 
+The *Billed Forced* column of the purchase order lines are shown only to the members of the technical group **Manage forced billed quantities on purchase orders**
+(administrator at installation; members kept on module updates). Add the users to this group from their user form
+(technical settings, developer mode).
 
 ## Authors
 

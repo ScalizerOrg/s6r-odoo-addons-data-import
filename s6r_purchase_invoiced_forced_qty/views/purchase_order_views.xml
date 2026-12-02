@@ -10,7 +10,7 @@
                            string="Billed Forced"
                            column_invisible="parent.state != 'purchase'"
                            optional="hide"
-                           groups="base.group_system"/>
+                           groups="s6r_purchase_invoiced_forced_qty.group_purchase_invoiced_forced_qty"/>
                 </xpath>
             </field>
         </record>

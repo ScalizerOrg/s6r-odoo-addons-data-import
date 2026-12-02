@@ -4,16 +4,27 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 17.0+e\n"
+"Project-Id-Version: Odoo Server 20.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-12 12:43+0000\n"
-"PO-Revision-Date: 2025-03-12 12:43+0000\n"
+"POT-Creation-Date: 2026-12-02 07:39+0000\n"
+"PO-Revision-Date: 2026-12-02 07:39+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
+
+#. module: s6r_sale_invoiced_forced_qty
+#: model:ir.module.module,description:base.module_s6r_sale_invoiced_forced_qty
+msgid ""
+"\n"
+"This module allows to force the invoiced quantity on Sale Orders,\n"
+"it is useful in customer data import scenarios where the historical invoices are not imported.\n"
+msgstr ""
+"\n"
+"Ce module permet de forcer la quantité facturée sur les commandes client,\n"
+"il est utile lors des reprises de données client où les factures historiques ne sont pas importées.\n"
 
 #. module: s6r_sale_invoiced_forced_qty
 #: model:ir.model.fields,help:s6r_sale_invoiced_forced_qty.field_sale_order_line__untaxed_amount_invoiced_forced
@@ -23,9 +34,18 @@ msgid ""
 "existing amount will not be taken in consideration when calculating the"
 "         total invoiced amount for the sale order. Therefore, reports "
 "relating to this sale order will be false."
-msgstr "Montant déjà facturé mais non lié à des factures existantes dans Odoo (pour l'import de données historiques)."
-"Si ce champ est laissé vide, le montant pré-existant ne sera pas pris en considération lors du calcul du"
-"montant total facturé pour la commande. Par conséquent, les rapports relatifs à cette commande seront faux."
+msgstr ""
+"Montant déjà facturé mais non lié à des factures existantes dans Odoo (pour "
+"l'import de données historiques).Si ce champ est laissé vide, le montant "
+"pré-existant ne sera pas pris en considération lors du calcul dumontant "
+"total facturé pour la commande. Par conséquent, les rapports relatifs à "
+"cette commande seront faux."
+
+#. module: s6r_sale_invoiced_forced_qty
+#: model:ir.model.fields,field_description:s6r_sale_invoiced_forced_qty.field_sale_order__display_name
+#: model:ir.model.fields,field_description:s6r_sale_invoiced_forced_qty.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
 
 #. module: s6r_sale_invoiced_forced_qty
 #: model:ir.model.fields,field_description:s6r_sale_invoiced_forced_qty.field_sale_order_line__untaxed_amount_invoiced_forced
@@ -38,6 +58,12 @@ msgid "Forced Invoiced Quantity"
 msgstr "Quantité facturée (forcée)"
 
 #. module: s6r_sale_invoiced_forced_qty
+#: model:ir.model.fields,field_description:s6r_sale_invoiced_forced_qty.field_sale_order__id
+#: model:ir.model.fields,field_description:s6r_sale_invoiced_forced_qty.field_sale_order_line__id
+msgid "ID"
+msgstr ""
+
+#. module: s6r_sale_invoiced_forced_qty
 #: model_terms:ir.ui.view,arch_db:s6r_sale_invoiced_forced_qty.sale_order_form_inherit_s6r
 msgid "Invoiced Amount (forced)"
 msgstr "Montant facturé (forcé)"
@@ -46,6 +72,11 @@ msgstr "Montant facturé (forcé)"
 #: model_terms:ir.ui.view,arch_db:s6r_sale_invoiced_forced_qty.sale_order_form_inherit_s6r
 msgid "Invoiced Qty (forced)"
 msgstr "Quantité facturée (forcée)"
+
+#. module: s6r_sale_invoiced_forced_qty
+#: model:res.groups,name:s6r_sale_invoiced_forced_qty.group_sale_invoiced_forced_qty
+msgid "Manage forced invoiced quantities on sale orders"
+msgstr "Gérer les quantités facturées forcées des ventes"
 
 #. module: s6r_sale_invoiced_forced_qty
 #: model:ir.model.fields,help:s6r_sale_invoiced_forced_qty.field_sale_order_line__qty_invoiced_forced
@@ -57,11 +88,29 @@ msgstr ""
 "(pour les import de données client historique)."
 
 #. module: s6r_sale_invoiced_forced_qty
+#: model:ir.module.module,shortdesc:base.module_s6r_sale_invoiced_forced_qty
+msgid "S6R Sale Order Invoiced Forced Qty"
+msgstr "S6R Commande client - Quantité facturée forcée"
+
+#. module: s6r_sale_invoiced_forced_qty
 #: model:ir.model,name:s6r_sale_invoiced_forced_qty.model_sale_order
 msgid "Sales Order"
-msgstr "Bon de commande"
+msgstr "Commande client"
 
 #. module: s6r_sale_invoiced_forced_qty
 #: model:ir.model,name:s6r_sale_invoiced_forced_qty.model_sale_order_line
 msgid "Sales Order Line"
 msgstr "Ligne de commande"
+
+#. module: s6r_sale_invoiced_forced_qty
+#: model:res.groups,comment:s6r_sale_invoiced_forced_qty.group_sale_invoiced_forced_qty
+msgid "Show the forced invoiced quantity and amount on sale order lines."
+msgstr ""
+"Affiche la quantité et le montant facturés forcés sur les lignes de commande"
+" client."
+
+#. module: s6r_sale_invoiced_forced_qty
+#: model:ir.module.module,summary:base.module_s6r_sale_invoiced_forced_qty
+msgid "This module allows to force the invoiced quantity on Sale Orders"
+msgstr ""
+"Ce module permet de forcer la quantité facturée sur les commandes client"
